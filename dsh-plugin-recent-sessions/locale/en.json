@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Recent sessions",
+    "description": "Adds a collapsible Recent sessions block to the foot of the left sidebar, directly below the workspace and session list and above Settings. It lists the ten most recently updated sessions with their titles and relative times, newest first, and opens a session when you click it; the session you have open is marked. Subagent children, never-used new sessions, and archived sessions stay out, matching what the workspace browser shows. The block starts expanded and remembers whether you folded it. Turning the bundle off removes the block; nothing else changes and no data is stored beyond that expand/collapse choice.",
+    "detail": "docs/DETAIL.md"
+  }
+}

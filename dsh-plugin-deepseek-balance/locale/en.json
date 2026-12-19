@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek balance",
+    "description": "Shows the signed-in DeepSeek balance in a pill under the message composer, beside the token statistics, and in the New Session row before the first prompt. The balance adds the recharge wallet and the granted bonus wallet per currency, and its tooltip breaks the total down; it refreshes when the window regains focus, every five minutes, and on click. When a read fails it keeps the last reading, marks it stale, and retries on click; while you are signed out it stays hidden. The reading comes from the account service that already owns the sign-in, so no new credential is stored. Turning the bundle off removes the pill and stops the reads.",
+    "detail": "docs/DETAIL.md"
+  }
+}

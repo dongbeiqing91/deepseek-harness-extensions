@@ -1,0 +1,6 @@
+# Client-only bundle: this row activates the package so its `dsh.client`
+# module can register the Recent sessions block in `sidebar.footer.action`.
+# The Host half renders nothing.
+- insert:
+    - id: recent-sessions
+      name: '@local/recent-sessions'

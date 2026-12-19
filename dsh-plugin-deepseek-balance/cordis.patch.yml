@@ -1,0 +1,5 @@
+# Client-only bundle: the row activates the package so its `dsh.client` module
+# registers the composer-dock pill. The Host half renders nothing.
+- insert:
+    - id: deepseek-balance
+      name: '@local/deepseek-balance'
